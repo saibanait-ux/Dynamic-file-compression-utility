@@ -16,9 +16,8 @@
 
 <br>
 
-### 🚀 [EXPLORE LIVE DEMO](YOUR_STREAMLIT_LIVE_DEMO_URL)
+### 🚀 [EXPLORE LIVE DEMO](https://dynamic-file-compression-utility-zlkxgoguyfmhbdytwxl8xk.streamlit.app/)
 
-**Replace the live demo URL above with your deployed Streamlit application URL.**
 
 </div>
 
