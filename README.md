@@ -16,7 +16,9 @@
 
 <br>
 
-### 🚀 [EXPLORE LIVE DEMO](https://dynamic-file-compression-utility-zlkxgoguyfmhbdytwxl8xk.streamlit.app/)
+### 🚀 [EXPLORE LIVE DEMO]
+
+(https://dynamic-file-compression-utility-zlkxgoguyfmhbdytwxl8xk.streamlit.app/)
 
 
 </div>
