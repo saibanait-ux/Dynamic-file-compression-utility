@@ -1,0 +1,32 @@
+Dynamic-File-Compression-Utility/
+│
+├── main.py
+├── cli.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── core/
+│   ├── __init__.py
+│   ├── detector.py
+│   ├── strategy.py
+│   ├── compress.py
+│   └── verify.py
+│
+├── processing/
+│   ├── __init__.py
+│   ├── archive.py
+│   ├── dict_train.py
+│   └── telemetry.py
+│
+├── api/
+│   ├── __init__.py
+│   └── compression_api.py
+│
+├── benchmarks/
+│   ├── __init__.py
+│   └── benchmark_dfc.py
+│
+└── tests/
+    ├── __init__.py
+    └── test_roundtrip.py
