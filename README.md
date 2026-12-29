@@ -170,43 +170,6 @@ DFC follows a modular processing pipeline:
 
 ---
 
-## 🖥️ Live Application
-
-<div align="center">
-
-### Experience DFC in Action
-
-🔗 **[OPEN DFC LIVE APPLICATION](YOUR_STREAMLIT_LIVE_DEMO_URL)**
-
-*Explore file compression, decompression, strategy selection, and performance analytics.*
-
-</div>
-
----
-
-## 📸 Application Screenshots
-
-Add your actual application screenshots in the `screenshots/` folder.
-
-<div align="center">
-
-### Dashboard Overview
-
-![Dashboard](screenshots/dashboard.png)
-
-### File Compression
-
-![Compression](screenshots/compression.png)
-
-### Integrity Verification
-
-![Verification](screenshots/verification.png)
-
-### Performance Analytics
-
-![Analytics](screenshots/analytics.png)
-
-</div>
 
 ---
 
